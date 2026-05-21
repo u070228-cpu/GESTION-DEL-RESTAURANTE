@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Gestión de Restaurante",
+  "description": "Sistema integral para gestionar mesas, comandas, cobros, inventario, personal, horarios y clientes en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
